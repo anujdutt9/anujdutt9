@@ -1,6 +1,6 @@
 # Hi, I'm Anuj Dutt.
 
-![Anuj Dutt — Efficient AI systems, from edge to cloud](assets/banner.svg)
+![Anuj Dutt | Efficient AI systems, from edge to cloud](assets/banner.svg)
 
 <p align="center">
   <a href="https://anujdutt9.github.io/">Website</a> ·
