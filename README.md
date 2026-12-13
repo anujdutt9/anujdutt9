@@ -3,7 +3,7 @@
 ![Anuj Dutt | Efficient AI systems, from edge to cloud](assets/banner.svg)
 
 <p align="center">
-  <a href="https://anujdutt9.github.io/">Website</a> ·
+  <a href="https://anujdutt.dev/">Website</a> ·
   <a href="https://www.linkedin.com/in/anujd9/">LinkedIn</a> ·
   <a href="https://twitter.com/anujdutt92">X / Twitter</a> ·
   <a href="https://www.youtube.com/user/Anujdutt9/videos">YouTube</a>
