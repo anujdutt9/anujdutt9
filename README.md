@@ -13,10 +13,6 @@ I'm a Machine Learning Engineer at Adobe. I design, build, and optimize AI syste
 
 Over the past decade, my work has spanned deep learning, real-time computer vision, on-device intelligence, and production generative AI systems. I care about making AI faster, more reliable, and computationally efficient.
 
-| Experience | Patents |
-| :---: | :---: |
-| **~10 years** in AI | **4** patents |
-
 ## Across the AI stack
 
 ![Five technical layers: applications, models, inference systems, optimization, and compute](assets/ai-stack.svg)
@@ -41,14 +37,6 @@ An inference control plane for multi-tenant workloads, exploring admission contr
 A lightweight, configurable agent runtime for exploring reliable tool execution, multi-agent orchestration, context management, and observability.
 
 **Focus:** Agent runtimes · tool execution · context · tracing
-
-## Professional background
-
-| Organization | Focus |
-| --- | --- |
-| **Adobe** | Production generative AI systems, architecture, and evaluation |
-| **Jabra** | AI architecture, real-time inference, hardware–software co-design |
-| **Bose** | Edge AI, deep learning, resource-constrained deployment |
 
 ## Research & community
 
