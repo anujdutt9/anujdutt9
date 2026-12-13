@@ -13,9 +13,9 @@ I'm a Machine Learning Engineer at Adobe. I design, build, and optimize AI syste
 
 Over the past decade, my work has spanned deep learning, real-time computer vision, on-device intelligence, and production generative AI systems. I care about making AI faster, more reliable, and computationally efficient.
 
-| Experience | Patents | Community | Kaggle |
-| :---: | :---: | :---: | :---: |
-| **~10 years** in AI | **4** patents | **Google Developer Expert** — ML | **3× Expert** |
+| Experience | Patents |
+| :---: | :---: |
+| **~10 years** in AI | **4** patents |
 
 ## Across the AI stack
 
@@ -52,6 +52,6 @@ A lightweight, configurable agent runtime for exploring reliable tool execution,
 
 ## Research & community
 
-Google Developer Expert (Machine Learning) · NeurIPS reviewer · CVPR workshops · Kaggle Expert · Patents
+NeurIPS reviewer · CVPR workshops · Patents
 
 I'm always interested in meaningful collaborations around efficient AI systems, inference engineering, and applied ML research.
